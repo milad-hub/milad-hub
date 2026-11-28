@@ -1,100 +1,46 @@
-# Hi, I'm Milad Jokar
+# Hi, I'm Milad
 
-I am an Angular Developer specialising in enterprise applications, workflow-driven systems, and developer tooling.
+I'm a full-stack developer with 6 years of experience, mostly on the frontend with Angular. I work on enterprise web applications with complex business workflows.
 
-I design and build maintainable frontend applications that simplify complex business processes while remaining scalable, reliable, and easy to evolve over time.
+I use Claude Code and Codex every day, and in my free time I build tools for developers and AI agents.
 
-Beyond day-to-day development, I enjoy creating open-source tools, reusable libraries, and technical resources that help developers build better software and improve engineering productivity.
-
-My interests include enterprise frontend architecture, software design, workflow systems, developer experience, and modern AI-assisted engineering practices.
-
-# Featured Projects
-
-### [ngx-signal-plus](https://github.com/milad-hub/ngx-signal-plus)
-
-A lightweight Angular library that extends native Angular Signals with practical utilities for real-world applications.
-
-**Highlights**
-
-- Validation
-- Persistence
-- Undo / Redo
-- Collections
-- Transactions
-- Middleware
-- Reactive Queries
-- Form Helpers
-
----
-
-### [orchestrate-agents](https://github.com/milad-hub/orchestrate-agents)
-
-Multi-agent orchestration for Claude Code and Codex CLI. A manager plans the work and delegates to researcher, worker and validator roles, then an independent judge reviews the result before it is returned.
-
-One specification, two generators — installs into either CLI.
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/milad-hub/orchestrate-agents/main/bootstrap.sh | bash
-```
-
----
+## Projects
 
 ### [deprecated-tracker](https://github.com/milad-hub/deprecated-tracker)
 
-A Visual Studio Code extension for detecting and managing deprecated APIs and dependencies, helping developers maintain healthier and more maintainable codebases.
+Finds deprecated code in TypeScript and JavaScript projects. It works in four places:
 
-# Areas of Focus
+- VS Code extension (5,000+ downloads on Open VSX)
+- CLI for CI, with a baseline so new deprecated code fails the build
+- MCP server, so Claude Code and Codex can check their own changes
+- [Browser scanner](https://milad-hub.github.io/deprecated-tracker), no install needed
 
-- Enterprise Angular Applications
-- Workflow & Business Process Systems
-- Frontend Architecture
-- Angular Signals & State Management
-- Developer Tooling & Developer Experience (DX)
-- AI-Assisted Software Engineering
-- Open Source
+### [orchestrate-agents](https://github.com/milad-hub/orchestrate-agents)
 
-# AI Engineering
+A multi-agent setup for Claude Code and Codex CLI. A manager plans the work and gives it to researcher, worker and validator agents. Then an independent judge reviews the result. One spec, two generators, it installs into either CLI.
 
-AI is an integral part of my engineering workflow.
+### [ngx-signal-plus](https://github.com/milad-hub/ngx-signal-plus)
 
-I use modern AI tools to accelerate software development while maintaining high standards of software quality, maintainability, and architecture.
+A utility library for Angular Signals: validation, persistence, undo/redo, collections and form helpers.
 
-Typical use cases include:
+### Other projects
 
-- Agentic development workflows
-- Software architecture exploration
-- Code generation
-- Test generation
-- Refactoring assistance
-- Documentation generation
-- Technical research
-- Code review support
+- [react-native-osmdroid](https://github.com/milad-hub/react-native-osmdroid): OpenStreetMap for React Native on Android (thousands of npm downloads a year)
+- [dnsping](https://github.com/milad-hub/dnsping): measures and ranks DNS server latency (Python)
+- [float-console](https://github.com/milad-hub/float-console): a Chrome extension that shows console logs in a floating panel
 
-# Engineering Toolkit
+## Stack
 
-### Frontend
+**Frontend:** Angular (Signals, standalone components, Router), TypeScript, RxJS, NgRx
 
-Angular • TypeScript • RxJS • Angular Signals
+**Backend:** Node.js, NestJS, Express, REST APIs
 
-### Backend
+**Testing:** Jasmine, Karma, Playwright
 
-Node.js • Express.js • REST APIs
+**DevOps:** Azure DevOps, GitHub Actions, Docker, Azure
 
-### Cloud
+**AI:** Claude Code, Codex, MCP, agent skills
 
-Microsoft Azure • Azure DevOps • Docker • GitHub Actions
+## Contact
 
-### AI
-
-ChatGPT • OpenAI Codex • Claude • Agentic Coding
-
-# Currently Exploring
-
-- Enterprise Application Architecture
-- Domain-Driven Design (DDD)
-- Workflow & Business Process Automation
-- AI-native Software Engineering
-
-# Connect
-
-- LinkedIn: https://www.linkedin.com/in/milad-jokar-647839212/
+[LinkedIn](https://www.linkedin.com/in/miladjokar/)
