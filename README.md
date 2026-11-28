@@ -8,9 +8,9 @@ I use Claude Code and Codex every day, and in my free time I build tools for dev
 
 ### [deprecated-tracker](https://github.com/milad-hub/deprecated-tracker)
 
-Finds deprecated code in TypeScript and JavaScript projects. It works in four places:
+Finds deprecated code in TypeScript and JavaScript projects (8,000+ downloads on Open VSX and npm). It works in four places:
 
-- VS Code extension (5,000+ downloads on Open VSX)
+- VS Code extension
 - CLI for CI, with a baseline so new deprecated code fails the build
 - MCP server, so Claude Code and Codex can check their own changes
 - [Browser scanner](https://milad-hub.github.io/deprecated-tracker), no install needed
