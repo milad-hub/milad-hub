@@ -23,11 +23,9 @@ A multi-agent setup for Claude Code and Codex CLI. A manager plans the work and 
 
 A utility library for Angular Signals: validation, persistence, undo/redo, collections and form helpers.
 
-### Other projects
+### [react-native-osmdroid](https://github.com/milad-hub/react-native-osmdroid)
 
-- [react-native-osmdroid](https://github.com/milad-hub/react-native-osmdroid): OpenStreetMap for React Native on Android (thousands of npm downloads a year)
-- [dnsping](https://github.com/milad-hub/dnsping): measures and ranks DNS server latency (Python)
-- [float-console](https://github.com/milad-hub/float-console): a Chrome extension that shows console logs in a floating panel
+OpenStreetMap for React Native on Android, with offline map tiles. Thousands of npm downloads a year.
 
 ## Stack
 
